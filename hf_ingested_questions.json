@@ -1,0 +1,4002 @@
+[
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| Linear regression estimator has the smallest variance among all unbiased estimators. Statement 2| The coefficients α assigned to the classifiers assembled by AdaBoost are always non-negative.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'False, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| RoBERTa pretrains on a corpus that is approximate 10x larger than the corpus BERT pretrained on. Statement 2| ResNeXts in 2018 usually used tanh activation functions.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'True, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| Support vector machines, like logistic regression models, give a probability distribution over the possible labels given an input example. Statement 2| We would expect the support vectors to remain the same in general as we move from a linear kernel to higher order polynomial kernels.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "A machine learning problem involves four attributes plus a class. The attributes have 3, 2, 2, and 2 possible values each. The class has 3 possible values. How many maximum possible different examples are there?",
+    "options": [
+      "12",
+      "24",
+      "48",
+      "72"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '72'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "As of 2020, which architecture is best for classifying high-resolution images?",
+    "options": [
+      "convolutional networks",
+      "graph networks",
+      "fully connected networks",
+      "RBF networks"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'convolutional networks'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| The log-likelihood of the data will always increase through successive iterations of the expectation maximation algorithm. Statement 2| One disadvantage of Q-learning is that it can only be used when the learner has prior knowledge of how its actions affect its environment.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Let us say that we have computed the gradient of our cost function and stored it in a vector g. What is the cost of one gradient descent update given the gradient?",
+    "options": [
+      "O(D)",
+      "O(N)",
+      "O(ND)",
+      "O(ND^2)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'O(D)'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| For a continuous random variable x and its probability distribution function p(x), it holds that 0 ≤ p(x) ≤ 1 for all x. Statement 2| Decision tree is learned by minimizing information gain.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Consider the Bayesian network given below. How many independent parameters are needed for this Bayesian Network H -> U <- P <- W?",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: '8'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "As the number of training examples goes to infinity, your model trained on that data will have:",
+    "options": [
+      "Lower variance",
+      "Higher variance",
+      "Same variance",
+      "None of the above"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Lower variance'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| The set of all rectangles in the 2D plane (which includes non axisaligned rectangles) can shatter a set of 5 points. Statement 2| The VC-dimension of k-Nearest Neighbour classifier when k = 1 is infinite.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'True, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "_ refers to a model that can neither model the training data nor generalize to new data.",
+    "options": [
+      "good fitting",
+      "overfitting",
+      "underfitting",
+      "all of the above"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'underfitting'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| The F1 score can be especially useful for datasets with class high imbalance. Statement 2| The area under the ROC curve is one of the main metrics used to assess anomaly detectors.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'True, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| The back-propagation algorithm learns a globally optimal neural network with hidden layers. Statement 2| The VC dimension of a line should be at most 2, since I can find at least one case of 3 points that cannot be shattered by any line.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "High entropy means that the partitions in classification are",
+    "options": [
+      "pure",
+      "not pure",
+      "useful",
+      "useless"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'not pure'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| Layer Normalization is used in the original ResNet paper, not Batch Normalization. Statement 2| DCGANs use self-attention to stabilize training.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "In building a linear regression model for a particular data set, you observe the coefficient of one of the features having a relatively high negative value. This suggests that",
+    "options": [
+      "This feature has a strong effect on the model (should be retained)",
+      "This feature does not have a strong effect on the model (should be ignored)",
+      "It is not possible to comment on the importance of this feature without additional information",
+      "Nothing can be determined."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'It is not possible to comment on the importance of this feature without additional information'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "For a neural network, which one of these structural assumptions is the one that most affects the trade-off between underfitting (i.e. a high bias model) and overfitting (i.e. a high variance model):",
+    "options": [
+      "The number of hidden nodes",
+      "The learning rate",
+      "The initial choice of weights",
+      "The use of a constant-term unit input"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'The number of hidden nodes'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "For polynomial regression, which one of these structural assumptions is the one that most affects the trade-off between underfitting and overfitting:",
+    "options": [
+      "The polynomial degree",
+      "Whether we learn the weights by matrix inversion or gradient descent",
+      "The assumed variance of the Gaussian noise",
+      "The use of a constant-term unit input"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'The polynomial degree'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| As of 2020, some models attain greater than 98% accuracy on CIFAR-10. Statement 2| The original ResNets were not optimized with the Adam optimizer.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'True, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "The K-means algorithm:",
+    "options": [
+      "Requires the dimension of the feature space to be no bigger than the number of samples",
+      "Has the smallest value of the objective function when K = 1",
+      "Minimizes the within class variance for a given number of clusters",
+      "Converges to the global optimum if and only if the initial means are chosen as some of the samples themselves"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Minimizes the within class variance for a given number of clusters'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| VGGNets have convolutional kernels of smaller width and height than AlexNet's first-layer kernels. Statement 2| Data-dependent weight initialization procedures were introduced before Batch Normalization.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'True, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "What is the rank of the following matrix? A = [[1, 1, 1], [1, 1, 1], [1, 1, 1]]",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '1'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| Density estimation (using say, the kernel density estimator) can be used to perform classification. Statement 2| The correspondence between logistic regression and Gaussian Naive Bayes (with identity class covariances) means that there is a one-to-one correspondence between the parameters of the two classifiers.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'True, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Suppose we would like to perform clustering on spatial data such as the geometrical locations of houses. We wish to produce clusters of many different sizes and shapes. Which of the following methods is the most appropriate?",
+    "options": [
+      "Decision Trees",
+      "Density-based clustering",
+      "Model-based clustering",
+      "K-means clustering"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Density-based clustering'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| In AdaBoost weights of the misclassified examples go up by the same multiplicative factor. Statement 2| In AdaBoost, weighted training error e_t of the tth weak classifier on training data with weights D_t tends to increase as a function of t.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'True, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "MLE estimates are often undesirable because",
+    "options": [
+      "they are biased",
+      "they have high variance",
+      "they are not consistent estimators",
+      "None of the above"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'they have high variance'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Computational complexity of Gradient descent is,",
+    "options": [
+      "linear in D",
+      "linear in N",
+      "polynomial in D",
+      "dependent on the number of iterations"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'polynomial in D'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Averaging the output of multiple decision trees helps _.",
+    "options": [
+      "Increase bias",
+      "Decrease bias",
+      "Increase variance",
+      "Decrease variance"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'Decrease variance'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "The model obtained by applying linear regression on the identified subset of features may differ from the model obtained at the end of the process of identifying the subset during",
+    "options": [
+      "Best-subset selection",
+      "Forward stepwise selection",
+      "Forward stage wise selection",
+      "All of the above"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Forward stage wise selection'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Neural networks:",
+    "options": [
+      "Optimize a convex objective function",
+      "Can only be trained with stochastic gradient descent",
+      "Can use a mix of different activation functions",
+      "None of the above"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Can use a mix of different activation functions'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Say the incidence of a disease D is about 5 cases per 100 people (i.e., P(D) = 0.05). Let Boolean random variable D mean a patient “has disease D” and let Boolean random variable TP stand for \"tests positive.\" Tests for disease D are known to be very accurate in the sense that the probability of testing positive when you have the disease is 0.99, and the probability of testing negative when you do not have the disease is 0.97. What is P(TP), the prior probability of testing positive.",
+    "options": [
+      "0.0368",
+      "0.473",
+      "0.078",
+      "None of the above"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: '0.078'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| After mapped into feature space Q through a radial basis kernel function, 1-NN using unweighted Euclidean distance may be able to achieve better classification performance than in original space (though we can’t guarantee this). Statement 2| The VC dimension of a Perceptron is smaller than the VC dimension of a simple linear SVM.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "The disadvantage of Grid search is",
+    "options": [
+      "It can not be applied to non-differentiable functions.",
+      "It can not be applied to non-continuous functions.",
+      "It is hard to implement.",
+      "It runs reasonably slow for multiple linear regression."
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'It runs reasonably slow for multiple linear regression.'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Predicting the amount of rainfall in a region based on various cues is a ______ problem.",
+    "options": [
+      "Supervised learning",
+      "Unsupervised learning",
+      "Clustering",
+      "None of the above"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Supervised learning'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Which of the following sentence is FALSE regarding regression?",
+    "options": [
+      "It relates inputs to outputs.",
+      "It is used for prediction.",
+      "It may be used for interpretation.",
+      "It discovers causal relationships"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'It discovers causal relationships'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Which one of the following is the main reason for pruning a Decision Tree?",
+    "options": [
+      "To save computing time during testing",
+      "To save space for storing the Decision Tree",
+      "To make the training set error smaller",
+      "To avoid overfitting the training set"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'To avoid overfitting the training set'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| The kernel density estimator is equivalent to performing kernel regression with the value Yi = 1/n at each point Xi in the original data set. Statement 2| The depth of a learned decision tree can be larger than the number of training examples used to create the tree.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Suppose your model is overfitting. Which of the following is NOT a valid way to try and reduce the overfitting?",
+    "options": [
+      "Increase the amount of training data.",
+      "Improve the optimisation algorithm being used for error minimisation.",
+      "Decrease the model complexity.",
+      "Reduce the noise in the training data."
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Improve the optimisation algorithm being used for error minimisation.'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| The softmax function is commonly used in mutliclass logistic regression. Statement 2| The temperature of a nonuniform softmax distribution affects its entropy.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'True, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Which of the following is/are true regarding an SVM?",
+    "options": [
+      "For two dimensional data points, the separating hyperplane learnt by a linear SVM will be a straight line.",
+      "In theory, a Gaussian kernel SVM cannot model any complex separating hyperplane.",
+      "For every kernel function used in a SVM, one can obtain an equivalent closed form basis expansion.",
+      "Overfitting in an SVM is not a function of number of support vectors."
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'For two dimensional data points, the separating hyperplane learnt by a linear SVM will be a straight line.'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Which of the following is the joint probability of H, U, P, and W described by the given Bayesian Network H -> U <- P <- W? [note: as the product of the conditional probabilities]",
+    "options": [
+      "P(H, U, P, W) = P(H) * P(W) * P(P) * P(U)",
+      "P(H, U, P, W) = P(H) * P(W) * P(P | W) * P(W | H, P)",
+      "P(H, U, P, W) = P(H) * P(W) * P(P | W) * P(U | H, P)",
+      "None of the above"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'P(H, U, P, W) = P(H) * P(W) * P(P | W) * P(U | H, P)'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| Since the VC dimension for an SVM with a Radial Base Kernel is infinite, such an SVM must be worse than an SVM with polynomial kernel which has a finite VC dimension. Statement 2| A two layer neural network with linear activation functions is essentially a weighted combination of linear separators, trained on a given dataset; the boosting algorithm built on linear separators also finds a combination of linear separators, therefore these two algorithms will give the same result.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| The ID3 algorithm is guaranteed to find the optimal decision tree. Statement 2| Consider a continuous probability distribution with density f() that is nonzero everywhere. The probability of a value x is equal to f(x).",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'False, False'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Given a Neural Net with N input nodes, no hidden layers, one output node, with Entropy Loss and Sigmoid Activation Functions, which of the following algorithms (with the proper hyper-parameters and initialization) can be used to find the global optimum?",
+    "options": [
+      "Stochastic Gradient Descent",
+      "Mini-Batch Gradient Descent",
+      "Batch Gradient Descent",
+      "All of the above"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'All of the above'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Adding more basis functions in a linear model, pick the most probably option:",
+    "options": [
+      "Decreases model bias",
+      "Decreases estimation bias",
+      "Decreases variance",
+      "Doesn’t affect bias and variance"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Decreases model bias'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Consider the Bayesian network given below. How many independent parameters would we need if we made no assumptions about independence or conditional independence H -> U <- P <- W?",
+    "options": [
+      "3",
+      "4",
+      "7",
+      "15"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '15'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Another term for out-of-distribution detection is?",
+    "options": [
+      "anomaly detection",
+      "one-class detection",
+      "train-test mismatch robustness",
+      "background detection"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'anomaly detection'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| We learn a classifier f by boosting weak learners h. The functional form of f’s decision boundary is the same as h’s, but with different parameters. (e.g., if h was a linear classifier, then f is also a linear classifier). Statement 2| Cross validation can be used to select the number of iterations in boosting; this procedure may help reduce overfitting.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'False, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "AIML",
+    "question_type": "theory",
+    "sub_topic": "Machine Learning & Neural Networks",
+    "difficulty": "medium",
+    "question_text": "Statement 1| Highway networks were introduced after ResNets and eschew max pooling in favor of convolutions. Statement 2| DenseNets usually cost more memory than ResNets.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'False, True'. Sourced from verified MMLU (Machine Learning Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which one of the following is the most appropriate definition of a 99% confidence interval?",
+    "options": [
+      "99% of the time in repeated samples, the interval would contain the true value of the parameter",
+      "99% of the time in repeated samples, the interval would contain the estimated value of the parameter",
+      "99% of the time in repeated samples, the null hypothesis will be rejected",
+      "99% of the time in repeated samples, the null hypothesis will not be rejected when it was false"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '99% of the time in repeated samples, the interval would contain the true value of the parameter'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "What is the main difference between the Dickey Fuller (DF) and Phillips-Perron (PP) approaches to unit root testing?",
+    "options": [
+      "ADF is a single equation approach to unit root testing while PP is a systems approach",
+      "PP tests reverse the DF null and alternative hypotheses so that there is stationarity under the null hypothesis of the PP test",
+      "The PP test incorporates an automatic correction for autocorrelated residuals in the test regression",
+      "PP tests have good power in small samples whereas DF tests do not."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'The PP test incorporates an automatic correction for autocorrelated residuals in the test regression'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "If there were a leverage effect in practice, what would be the shape of the news impact curve for as model that accounted for that leverage?",
+    "options": [
+      "It would rise more quickly for negative disturbances than for positive ones of the same magnitude",
+      "It would be symmetrical about zero",
+      "It would rise less quickly for negative disturbances than for positive ones of the same magnitude",
+      "It would be zero for all positive disturbances"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'It would rise more quickly for negative disturbances than for positive ones of the same magnitude'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements is false concerning the linear probability model?",
+    "options": [
+      "There is nothing in the model to ensure that the estimated probabilities lie between zero and one",
+      "Even if the probabilities are truncated at zero and one, there will probably be many observations for which the probability is either exactly zero or exactly one",
+      "The error terms will be heteroscedastic and not normally distributed",
+      "The model is much harder to estimate than a standard regression model with a continuous dependent variable"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'The model is much harder to estimate than a standard regression model with a continuous dependent variable'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements concerning the regression population and sample is FALSE?",
+    "options": [
+      "The population is the total collection of all items of interest",
+      "The population can be infinite",
+      "In theory, the sample could be larger than the population",
+      "A random sample is one where each individual item from the population is equally likely to be drawn."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'In theory, the sample could be larger than the population'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements is INCORRECT concerning a comparison of the Box-Pierce Q and the Ljung-Box Q* statistics for linear dependence in time series?",
+    "options": [
+      "Asymptotically, the values of the two test statistics will be equal",
+      "The Q test has better small-sample properties than the Q*",
+      "The Q test is sometimes over-sized for small samples",
+      "As the sample size tends towards infinity, both tests will show a tendency to always reject the null hypothesis of zero autocorrelation coefficients."
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'The Q test has better small-sample properties than the Q*'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "A parsimonious model is one that",
+    "options": [
+      "Includes too many variables",
+      "Includes as few variables as possible to explain the data",
+      "Is a well-specified model",
+      "Is a mis-specified model"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Includes too many variables'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following is NOT a feature of continuously compounded returns (i.e. log-returns)?",
+    "options": [
+      "They can be interpreted as continuously compounded changes in the prices",
+      "They can be added over time to give returns for longer time periods",
+      "They can be added across a portfolio of assets to give portfolio returns",
+      "They are usually fat-tailed"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'They can be added across a portfolio of assets to give portfolio returns'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following features of financial asset return time-series could be captured using a standard GARCH(1,1) model?\n\ni) Fat tails in the return distribution\n\n\nii) Leverage effects\n\n\niii) Volatility clustering\n\n\niv) Volatility affecting returns",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '(i) and (iii) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Consider the estimation of a GARCH-M model. If the data employed were a time-series of daily corporate bond percentage returns, which of the following would you expect the value of the GARCH-in-mean parameter estimate to be?",
+    "options": [
+      "Less than -1",
+      "Between -1 and 0",
+      "Between 0 and 1",
+      "Bigger than 1"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Between 0 and 1'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Under which of the following situations would bootstrapping be preferred to pure simulation?\n\ni) If it is desired that the distributional properties of the data in the experiment\n\nare the same as those of some actual data\n\n\nii) If it is desired that the distributional properties of the data in the experiment\n\nare known exactly\n\n\niii) If the distributional properties of the actual data are unknown\n\n\niv) If the sample of actual data available is very small",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iv) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '(i) and (iii) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following may be consequences of one or more of the CLRM assumptions being violated?\n\ni) The coefficient estimates are not optimal\n\n\nii) The standard error estimates are not optimal\n\n\niii) The distributions assumed for the test statistics are inappropriate\n\n\niv) Conclusions regarding the strength of relationships between the dependent\n\nand independent variables may be invalid.",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '(i), (ii), (iii), and (iv)'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements is true concerning forecasting in econometrics?",
+    "options": [
+      "Forecasts can only be made for time-series data",
+      "Mis-specified models are certain to produce inaccurate forecasts",
+      "Structural forecasts are simpler to produce than those from time series models",
+      "In-sample forecasting ability is a poor test of model adequacy"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'In-sample forecasting ability is a poor test of model adequacy'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "The pacf is necessary for distinguishing between",
+    "options": [
+      "An AR and an MA model",
+      "An AR and an ARMA model",
+      "An MA and an ARMA model",
+      "Different models from within the ARMA family"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'An AR and an ARMA model'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Negative residual autocorrelation is indicated by which one of the following?",
+    "options": [
+      "A cyclical pattern in the residuals",
+      "An alternating pattern in the residuals",
+      "A complete randomness in the residuals",
+      "Residuals that are all close to zero"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'An alternating pattern in the residuals'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements are true concerning a comparison between ARCH(q) and GARCH(1,1) models?\n\ni) The ARCH(q) model is likely to be the more parsimonious\n\n\nii) The ARCH(q) model is the more likely to violate non-negativity constraints\n\n\niii) The ARCH(q) model can allow for an infinite number of previous lags of squared\n\nreturns to affect the current conditional variance\n\n\niv) The GARCH(1,1) model will usually be sufficient to capture all of the dependence\n\nin the conditional variance",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '(ii) and (iv) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements are true concerning a triangular or recursive system?\n\ni) The parameters can be validly estimated using separate applications of OLS to\n\neach equation\n\n\nii) The independent variables may be correlated with the error terms in other\n\nequations\n\n\niii) An application of 2SLS would lead to unbiased but inefficient parameter estimates\n\n\niv) The independent variables may be correlated with the error terms in the equations\n\nin which they appear as independent variables",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: '(i), (ii), and (iii) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which one of the following statements best describes the algebraic representation of the fitted regression line?",
+    "options": [
+      "\\hat{y}_t = \\hat{\\alpha} + \\hat{\\beta}x_t + \\hat{u}_t",
+      "\\hat{y}_t = \\hat{\\alpha} + \\hat{\\beta}x_t",
+      "\\hat{y}_t = \\hat{\\alpha} + \\hat{\\beta}x_t + u_t",
+      "y_t = \\hat{\\alpha} + \\hat{\\beta}x_t + \\hat{u}_t"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '\\hat{y}_t = \\hat{\\alpha} + \\hat{\\beta}x_t'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "What are the dimensions of $\\hat{u}^t \\hat{u}?",
+    "options": [
+      "T x k",
+      "T x 1",
+      "k x 1",
+      "1 x 1"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '1 x 1'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "The characteristic roots of the MA process\n\n$y_t = -3u_{t-1} + u_{t-2} + u_t$\n\nare",
+    "options": [
+      "1 and 2",
+      "1 and 0.5",
+      "2 and -0.5",
+      "1 and -3"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '1 and 0.5'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following is an equivalent expression for saying that the explanatory variable is \"non-stochastic\"?",
+    "options": [
+      "The explanatory variable is partly random",
+      "The explanatory variable is fixed in repeated samples",
+      "The explanatory variable is correlated with the errors",
+      "The explanatory variable always has a value of one"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'The explanatory variable is fixed in repeated samples'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Suppose that the Durbin Watson test is applied to a regression containing two explanatory variables plus a constant with 50 data points. The test statistic takes a value of 1.53. What is the appropriate conclusion?",
+    "options": [
+      "Residuals appear to be positively autocorrelated",
+      "Residuals appear to be negatively autocorrelated",
+      "Residuals appear not to be autocorrelated",
+      "The test result is inconclusive"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'The test result is inconclusive'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "If OLS is used in the presence of autocorrelation, which of the following will be likely consequences?\n\ni) Coefficient estimates may be misleading\n\n\nii) Hypothesis tests could reach the wrong conclusions\n\n\niii) Forecasts made from the model could be biased\n\n\niv) Standard errors may inappropriate",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '(ii) and (iv) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "What will be the properties of the OLS estimator in the presence of multicollinearity?",
+    "options": [
+      "It will be consistent, unbiased and efficient",
+      "It will be consistent and unbiased but not efficient",
+      "It will be consistent but not unbiased",
+      "It will not be consistent"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'It will be consistent, unbiased and efficient'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which one of the following would NOT be a consequence of using non-stationary data in levels form?",
+    "options": [
+      "The regression $R^2$ may be spuriously high",
+      "Test statistics may not follow standard distributions",
+      "Statistical inferences may be invalid",
+      "Parameter estimates may be biased"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'Parameter estimates may be biased'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "If a series, y, follows a random walk, what is the optimal one-step ahead forecast of y?",
+    "options": [
+      "The current value of y",
+      "Zero",
+      "One",
+      "The average value of y over the in-sample period"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'The current value of y'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "The order condition is",
+    "options": [
+      "A necessary and sufficient condition for identification",
+      "A necessary but not sufficient condition for identification",
+      "A sufficient but not necessary condition for identification",
+      "A condition that is nether necessary nor sufficient for identification"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'A necessary but not sufficient condition for identification'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "If an estimator is said to have minimum variance, which of the following statements is NOT implied?",
+    "options": [
+      "The probability that the estimate is a long way away from its true value is minimised",
+      "The estimator is efficient",
+      "Such an estimator would be termed \"best\"",
+      "Such an estimator will always be unbiased"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'Such an estimator will always be unbiased'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following are disadvantages of the Dickey-Fuller / Engle-Granger approach to testing for cointegration and modelling cointegrating relationships?\n\ni) Only one cointegrating relationship can be estimated\n\nii) Particularly for small samples. There is a high chance of the tests suggestingthat variables are not cointegrated when they are\n\niii) It is not possible to make inferences on the cointegrating regression\n\niv) The procedure forces the researcher to specify which is the dependent variable and which are the independent variables.",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '(i), (ii), (iii), and (iv)'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements is true concerning the population regression function (PRF) and sample regression function (SRF)?",
+    "options": [
+      "The PRF is the estimated model",
+      "The PRF is used to infer likely values of the SRF",
+      "Whether the model is good can be determined by comparing the SRF and the PRF",
+      "The PRF is a description of the process thought to be generating the data."
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'The PRF is a description of the process thought to be generating the data.'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which one of the following is a disadvantage of the general to specific or \"LSE\" (\"Hendry\") approach to building econometric models, relative to the specific to general approach?",
+    "options": [
+      "Some variables may be excluded at the first stage leading to coefficient biases",
+      "The final model may lack theoretical interpretation",
+      "The final model may be statistically inadequate",
+      "If the initial model is mis-specified, all subsequent steps will be invalid."
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'The final model may lack theoretical interpretation'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements are true concerning maximum likelihood (ML) estimation in the context of GARCH models?\n\ni) Maximum likelihood estimation selects the parameter values that maximise the\n\nprobability that we would have actually observed the values of the series y that we\n\nactually did.\n\n\nii) GARCH models can only be estimated by ML and not by OLS\n\n\niii) For estimation of a standard linear model (with no GARCH), the OLS and ML\n\nestimates for the slope and intercept parameters will be identical but the estimator\n\nfor the variance of the disturbances is slightly different\n\n\niv) Most computer packages use numerical procedures to estimate GARCH models\n\nrather than a set of analytical formulae",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '(i), (ii), (iii), and (iv)'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Including relevant lagged values of the dependent variable on the right hand side of a regression equation could lead to which one of the following?",
+    "options": [
+      "Biased but consistent coefficient estimates",
+      "Biased and inconsistent coefficient estimates",
+      "Unbiased but inconsistent coefficient estimates",
+      "Unbiased and consistent but inefficient coefficient estimates."
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Biased but consistent coefficient estimates'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which one of the following factors is likely to lead to a relatively high degree of out-of-sample forecast accuracy?",
+    "options": [
+      "A model that is based on financial theory",
+      "A model that contains many variables",
+      "A model whose dependent variable has recently exhibited a structural change",
+      "A model that is entirely statistical in nature with no room for judgmental modification of forecasts"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'A model that is based on financial theory'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following are plausible approaches to dealing with residual autocorrelation?\n\ni) Take logarithms of each of the variables\n\nii) Add lagged values of the variables to the regression equation\n\niii) Use dummy variables to remove outlying observations\n\niv) Try a model in first differenced form rather than in levels.",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '(ii) and (iv) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "For an autoregressive process to be considered stationary",
+    "options": [
+      "The roots of the characteristic equation must all lie inside the unit circle",
+      "The roots of the characteristic equation must all lie on the unit circle",
+      "The roots of the characteristic equation must all lie outside the unit circle",
+      "The roots of the characteristic equation must all be less than one in absolute value"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'The roots of the characteristic equation must all lie outside the unit circle'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements are true concerning information criteria?\n\n(i) Adjusted R-squared is an information criterion\n\n(ii) If the residual sum of squares falls when an additional term is added, the value of the information criterion will fall\n\n(iii) Akaike's information criterion always leads to model orders that are at least as large as those of Schwarz's information criterion\n\n(iv) Akaike's information criterion is consistent",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '(i) and (iii) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "The \"within transform\" involves",
+    "options": [
+      "Taking the average values of the variables",
+      "Subtracting the mean of each entity away from each observation on that entity",
+      "Estimating a panel data model using least squares dummy variables",
+      "Using both time dummies and cross-sectional dummies in a fixed effects panel model"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Subtracting the mean of each entity away from each observation on that entity'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "The purpose of \"augmenting\" the Dickey-Fuller test regression is to",
+    "options": [
+      "Ensure that there is no heteroscedasticity in the test regression residuals.",
+      "Ensure that the test regression residuals are normally distributed",
+      "Ensure that there is no autocorrelation in the test regression residuals",
+      "Ensure that all of the non-stationarity is taken into account."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Ensure that there is no autocorrelation in the test regression residuals'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "If a series, y, follows a random walk with drift b, what is the optimal one-step ahead forecast of the change in y?",
+    "options": [
+      "The current value of y",
+      "Zero",
+      "One",
+      "The average value of the change in y over the in-sample period"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'The average value of the change in y over the in-sample period'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following are plausible approaches to dealing with a model that exhibits heteroscedasticity?\n\ni) Take logarithms of each of the variables\n\nii) Use suitably modified standard errors\n\niii) Use a generalised least squares procedure\n\niv) Add lagged values of the variables to the regression equation.",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: '(i), (ii), and (iii) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements are true concerning the standardised residuals (residuals divided by their respective conditional standard deviations) from an estimated GARCH model?\n\ni) They are assumed to be normally distributed\n\n\nii) Their squares will be related to their lagged squared values if the GARCH model is\n\nappropriate\n\n\niii) In practice, they are likely to have fat tails\n\n\niv) If the GARCH model is adequate, the standardised residuals and the raw residuals\n\nwill be identical",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '(i) and (iii) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which one of the following statements is true concerning VARs?",
+    "options": [
+      "The coefficient estimates have intuitive theoretical interpretations",
+      "The coefficient estimates usually have the same sign for all of the lags of a given variable in a given equation",
+      "VARs often produce better forecasts than simultaneous equation structural models",
+      "All of the components of a VAR must be stationary before it can be used for forecasting"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'VARs often produce better forecasts than simultaneous equation structural models'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements is INCORRECT concerning the classical hypothesis testing framework?",
+    "options": [
+      "If the null hypothesis is rejected, the alternative is accepted",
+      "The null hypothesis is the statement being tested while the alternative encompasses the remaining outcomes of interest",
+      "The test of significance and confidence interval approaches will always give the same conclusions",
+      "Hypothesis tests are used to make inferences about the population parameters."
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'If the null hypothesis is rejected, the alternative is accepted'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "An ARMA(p,q) (p, q are integers bigger than zero) model will have",
+    "options": [
+      "An acf and pacf that both decline geometrically",
+      "An acf that declines geometrically and a pacf that is zero after p lags",
+      "An acf that declines geometrically and a pacf that is zero after q lags",
+      "An acf that is zero after p lags and a pacf that is zero after q lags"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'An acf and pacf that both decline geometrically'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Suppose that the following regression is estimated using 27 quarterly observations:\n\n$y_t = \\beta_1 + \\beta_2 x_2 + \\beta_3 x_{3t} + u_t$\n\nWhat is the appropriate critical value for a 2-sided 5% size of test of $H_0: \\beta_3 = 1$?",
+    "options": [
+      "1.64",
+      "1.71",
+      "2.06",
+      "1.96"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: '2.06'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Suppose that two researchers, using the same 3 variables and the same 250 observations on each variable, estimate a VAR. One estimates a VAR(6), while the other estimates a VAR(4). The determinants of the variance-covariance matrices of the residuals for each VAR are 0.0036 and 0.0049 respectively. What is the values of the test statistic for performing a test of whether the VAR(6) can be restricted to a VAR(4)?",
+    "options": [
+      "77.07",
+      "0.31",
+      "0.33",
+      "4.87"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '77.07'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following is a DISADVANTAGE of using pure time-series models (relative to structural models)?",
+    "options": [
+      "They are not theoretically motivated",
+      "They cannot produce forecasts easily",
+      "They cannot be used for very high frequency data",
+      "It is difficult to determine the appropriate explanatory variables for use in pure time-series models"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'They are not theoretically motivated'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following are alternative names for the dependent variable (usually denoted by y) in linear regression analysis?\n\n(i) The regressand\n\n(ii) The regressor\n\n(iii) The explained variable\n\n(iv) The explanatory variable",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '(i) and (iii) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "DataScience",
+    "question_type": "theory",
+    "sub_topic": "Statistics, Econometrics & Data Analysis",
+    "difficulty": "medium",
+    "question_text": "Which of the following are advantages of the VAR approach to modelling the relationship between variables relative to the estimation of full structural models?\n\ni) VARs receive strong motivation from financial and economic theory\n\n\nii) VARs in their reduced forms can be used easily to produce time-series forecasts\n\n\niii) VAR models are typically highly parsimonious\n\n\niv) OLS can be applied separately to each equation in a reduced form VAR",
+    "options": [
+      "(ii) and (iv) only",
+      "(i) and (iii) only",
+      "(i), (ii), and (iii) only",
+      "(i), (ii), (iii), and (iv)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '(ii) and (iv) only'. Sourced from verified MMLU (Econometrics & Statistics Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "The access matrix approach to protection has the difficulty that",
+    "options": [
+      "the matrix, if stored directly, is large and can be clumsy to manage",
+      "it is not capable of expressing complex protection requirements",
+      "deciding whether a process has access to a resource is undecidable",
+      "there is no way to express who has rights to change the access matrix itself"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'the matrix, if stored directly, is large and can be clumsy to manage'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "An integer c is a common divisor of two integers x and y if and only if c is a divisor of x and c is a divisor of y. Which of the following sets of integers could possibly be the set of all common divisors of two integers?",
+    "options": [
+      "{-6,-2, -1, 1, 2, 6}",
+      "{-6, -2, -1, 0, 1, 2, 6}",
+      "{-6, -3, -2, -1, 1, 2, 3, 6}",
+      "{-6, -3, -2, -1, 0, 1, 2, 3, 6}"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: '{-6, -3, -2, -1, 1, 2, 3, 6}'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "In the NoNicks operating system, the time required by a single file-read operation has four nonoverlapping components:\ndisk seek time-25 msec\ndisk latency time-8 msec\ndisk transfer time- 1 msec per 1,000 bytes\noperating system overhead-1 msec per 1,000 bytes + 10 msec\nIn version 1 of the system, the file read retrieved blocks of 1,000 bytes. In version 2, the file read (along with the underlying layout on disk) was modified to retrieve blocks of 4,000 bytes. The ratio of-the time required to read a large file under version 2 to the time required to read the same large file under version 1 is approximately",
+    "options": [
+      "1:4",
+      "1:3.5",
+      "1:1",
+      "1.1:1"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '1:3.5'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "code_snippet",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "You want to cluster 7 points into 3 clusters using the k-Means Clustering algorithm. Suppose after the first iteration, clusters C1, C2 and C3 contain the following two-dimensional points: C1 contains the 2 points: {(0,6), (6,0)} C2 contains the 3 points: {(2,2), (4,4), (6,6)} C3 contains the 2 points: {(5,5), (7,7)} What are the cluster centers computed for these 3 clusters?",
+    "options": [
+      "C1: (3,3), C2: (4,4), C3: (6,6)",
+      "C1: (3,3), C2: (6,6), C3: (12,12)",
+      "C1: (6,6), C2: (12,12), C3: (12,12)",
+      "C1: (0,0), C2: (48,48), C3: (35,35)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'C1: (3,3), C2: (4,4), C3: (6,6)'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Any set of Boolean operators that is sufficient to represent all Boolean expressions is said to be complete. Which of the following is NOT complete?",
+    "options": [
+      "{AND, NOT}",
+      "{NOT, OR}",
+      "{AND, OR}",
+      "{NAND}"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: '{AND, OR}'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Consider the collection of all undirected graphs with 10 nodes and 6 edges. Let M and m, respectively, be the maximum and minimum number of connected components in any graph in the collection. If a graph has no selfloops and there is at most one edge between any pair of nodes, which of the following is true?",
+    "options": [
+      "M = 10, m = 10",
+      "M = 10, m = 1",
+      "M = 7, m = 4",
+      "M = 6, m = 4"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'M = 7, m = 4'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Resolution theorem proving for showing that a formula of propositional logic is not satisfiable has which of the following properties?\nI. It is a sound proof system in the sense that there does not exist a proof of the unsatisfiability of a satisfiable formula of propositional logic.\nII. It is a complete proof system in the sense that there is a proof of unsatisfiability for every unsa tisfiable formula of propositional logic.\nIII. It is a succinct proof system in the sense that whenever an unsatisfiable formula F of propositional logic has a resolution proof, F also has a proof whose length is polynomial in the length of F.",
+    "options": [
+      "I only",
+      "III only",
+      "I and II only",
+      "I and III only"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'I and II only'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements describe(s) properties of a purely segmented memory system?\nI. It divides memory into units of equal size.\nII. It permits implementation of virtual memory.\nIII. It suffers from internal fragmentation.",
+    "options": [
+      "I only",
+      "II only",
+      "III only",
+      "I and III"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'II only'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements about floating-point arithmetic is NOT true?",
+    "options": [
+      "It is inherently nonassociative because some numbers have no exact representation.",
+      "It is inherently nonassociative because there have to be upper and lower bounds on the size of numbers.",
+      "Associativity can be achieved with appropriate roundoff conventions.",
+      "Some rational numbers have no exact representation."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Associativity can be achieved with appropriate roundoff conventions.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Suppose sharing of tiles in a multilevel directory structure is achieved with directory entries that are links pointing to a node containing information about a shared file. Information in this node includes (1) the owner of the file, (2) a count of the number of links to the tile, and (3) the disk block numbers of the file. What is a primary drawback to this approach to sharing?",
+    "options": [
+      "If the owner modifies the file, another user who does not share will see the changes.",
+      "If the owner renames the file, other users will not be able to access it.",
+      "If the owner is allowed to delete a file, dangling links may result.",
+      "If any user who shares the file appends to it, others who share it will not be able to access the new disk blocks."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'If the owner is allowed to delete a file, dangling links may result.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Mergesort works by splitting a list of n numbers in half, sorting each half recursively, and merging the two halves. Which of the following data structures will allow mergesort to work in O(n log n) time?\nI. A singly linked list\nII. A doubly linked list\nIII. An array",
+    "options": [
+      "None",
+      "III only",
+      "I and II only",
+      "I, II, and III"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'I, II, and III'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "If p(x) is the minimal-degree interpolating polynomial for the real-valued function f(x) at the n + 1 distinct real numbers x0, .... xn what is the maximum possible degree of p(x)?",
+    "options": [
+      "n",
+      "n + 1",
+      "n + 2",
+      "2n"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'n'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "An internal hash table has 5 buckets, numbered 0, 1, 2, 3, 4. Keys are integers, and the hash function h(i) = i mod 5 is used, with linear resolution of collisions (i.e., if bucket h(i) is filled, the buckets h(i) + 1, h(i) + 2, ... are tried successively with all bucket numbers computed modulo 5). If elements with keys 13, 8, 24, 10, and 3 are inserted, m that order, into an initially blank hash table, then the content of the bucket numbered 2 is",
+    "options": [
+      "3",
+      "8",
+      "10",
+      "13"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '3'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "TCP protocol is responsible (among other things) for",
+    "options": [
+      "Routing packets through the network",
+      "Reliable delivery of packets between directly connected machines",
+      "Reliable delivery of large (multi-packet) messages between machines that are not necessarily directly connected",
+      "Dealing with differences among operating system architectures"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Reliable delivery of large (multi-packet) messages between machines that are not necessarily directly connected'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Let A and B be two sets of words (strings) from Σ*, for some alphabet of symbols Σ. Suppose that B is a subset of A. Which of the following statements must always be true of A and B ?\nI. If A is finite, then B is finite.\nII. If A is regular, then B is regular.\nIII. If A is context-free, then B is context-free.",
+    "options": [
+      "I only",
+      "II only",
+      "III only",
+      "I and II only"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'I only'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "For all strings x, the function x^M is defined recursively as follows.\ne^M= e, and\nif w is a string and a is a string with length 1, then\n(aw)^M = aw^Ma.\nLet a be a string with length 1, and let x and y be arbitrary strings. Which of the following is true?",
+    "options": [
+      "a^M = a",
+      "(ax)^M = (xa)^M",
+      "(xy)^M = y^Mx^M",
+      "None of the above"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'None of the above'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following is NOT a reasonable justification for choosing to busy-wait on an asynchronous event?",
+    "options": [
+      "The wait is expected to be short.",
+      "A busy-wait loop is easier to code than an interrupt handler.",
+      "There is no other work for the processor to do.",
+      "The program executes on a time-sharing system."
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'The program executes on a time-sharing system.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "code_snippet",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "The language {ww | w in (0 + 1)*} is",
+    "options": [
+      "not accepted by any Turing machine",
+      "accepted by some Turing machine, but by no pushdown automaton",
+      "accepted by some pushdown automaton, but not context-free",
+      "context-free, but not regular"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'accepted by some Turing machine, but by no pushdown automaton'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements about Ethernets is typically FALSE?",
+    "options": [
+      "Ethernets use circuit switching to send messages.",
+      "Ethernets use buses with multiple masters.",
+      "Ethernet protocols use a collision-detection method to ensure that messages are transmitted properly.",
+      "Networks connected by Ethernets are limited in length to a few hundred meters."
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Ethernets use circuit switching to send messages.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Let P be a procedure that for some inputs calls itself (i.e., is recursive). If P is guaranteed to terminate, which of the following statements must be true?\nI. P has a local variable.\nII. P has an execution path where it does not call itself.\nIII. P either refers to a global variable or has at least one parameter.",
+    "options": [
+      "I only",
+      "II only",
+      "I and II only",
+      "II and III only"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'II and III only'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following comes closest to being a perfectly secure encryption scheme?",
+    "options": [
+      "The Caesar Cipher, a substitution cipher",
+      "DES (Data Encryption Standard), a symmetric-key algorithm",
+      "Enigma, a transposition cipher",
+      "One-time pad"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'One-time pad'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Of the following problems concerning a given undirected graph G, which is currently known to be solvable in polynomial time?",
+    "options": [
+      "Finding a longest simple cycle in G",
+      "Finding a shortest cycle in G",
+      "Finding ALL spanning trees of G",
+      "Finding a largest clique in G"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Finding a shortest cycle in G'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "The IP protocol is primarily concerned with",
+    "options": [
+      "Routing packets through the network",
+      "Reliable delivery of packets between directly connected machines",
+      "Reliable delivery of large (multi-packet) messages between machines that are not necessarily directly connected",
+      "Dealing with differences among operating system architectures"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Routing packets through the network'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Of the following, which best approximates the ratio of the number of nonterminal nodes to the total number of nodes in a complete K-ary tree of depth N?",
+    "options": [
+      "1/K",
+      "K-1/K",
+      "log_10 (1/N)",
+      "N-1/m"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '1/K'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Consider a computer system in which processes can request and release one or more resources. Once a process has been granted a resource, the process has exclusive use of that resource until it is released. If a process requests a resource that is already in use, the process enters a queue for that resource, waiting until the resource is available. Which of the following will NOT deal effectively with the problem of deadlock?",
+    "options": [
+      "Giving priorities to processes and ordering the wait queues by priority",
+      "Having a process request all its required resources when it first begins, and restarting if it cannot obtain them all",
+      "Numbering the resources and requiring that processes request resources in order of increasing number",
+      "Having processes time out and restart after a random interval of waiting"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Giving priorities to processes and ordering the wait queues by priority'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "\"Magic memory\"' has two operations: Read and Clear. Both are indivisible and mutually exclusive. Clear sets the magic memory to zero. Read returns a value that represents the number of Read operations since the last Clear operation. Which of the following is (are) true of \"Magic memory\"?\nI. It can provide the functionality of an atomic Test-and-Set.\nII. It can be used to coordinate processes running on a shared-memory multiprocessor.\nIII. It is only useful on a multiprocessor.",
+    "options": [
+      "I only",
+      "II only",
+      "III only",
+      "I and II"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'I and II'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following is the name of the data structure in a compiler that is responsible for managing information about variables and their attributes?",
+    "options": [
+      "Abstract Syntax Tree (AST)",
+      "Attribute Grammar",
+      "Symbol Table",
+      "Semantic Stack"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Symbol Table'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following algorithms has running time Θ(n^2) in the worst case but Θ(n log n) on average?",
+    "options": [
+      "Bubblesort",
+      "Mergesort",
+      "Heapsort",
+      "Quicksort"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'Quicksort'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Languages with a structure that implements abstract data types (e.g., a C++ class) can prevent access to components of this structure by all operations except those that are part of this structure. However, definitions of such a structure often contain declarations of components of the structure (e.g., the header file for a C++ class may contain declarations of its private components). For such a language, an object's name could be bound at run time to stack storage for its component values (direct representation) or to a stack pointer referencing heap storage for its component values (indirect representation). Which of the following statements about comparisons between direct and indirect representations is (are) true?\nI. Indirect representation noticeably increases compilation time.\nII. Direct representation decreases the time needed to access components of a variable.\nIII. When the storage size of some private component of a variable changes, indirect representation minimizes the number of recompilations of source modules that must be performed.",
+    "options": [
+      "I only",
+      "III only",
+      "I and II only",
+      "II and III only"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'II and III only'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following is NOT a property of bitmap graphics?",
+    "options": [
+      "Fast hardware exists to move blocks of pixels efficiently.",
+      "Realistic lighting and shading can be done.",
+      "All line segments can be displayed as straight.",
+      "Polygons can be filled with solid colors and textures."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'All line segments can be displayed as straight.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following is true of interrupts?",
+    "options": [
+      "They are generated when memory cycles are \"stolen\".",
+      "They are used in place of data channels.",
+      "They can indicate completion of an I/O operation.",
+      "They cannot be generated by arithmetic operations."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'They can indicate completion of an I/O operation.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "In a height-balanced binary search tree, the heights of the left and right descendents of any node differ by at most 1. Which of the following are true of such a tree?\nI. Worst-case search time is logarithmic in the number of nodes.\nII. Average-case search time is logarithmic in the number of nodes.\nIII. Best-case search time is proportional to the height of the tree.\nIV. The height of the tree is logarithmic in the number of nodes.",
+    "options": [
+      "I and III only",
+      "II and III only",
+      "II and IV only",
+      "I, II, and IV"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'I, II, and IV'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Bob writes down a number between 1 and 1,000. Mary must identify that number by asking \"yes/no\" questions of Bob. Mary knows that Bob always tells the truth. If Mary uses an optimal strategy, then she will determine the answer at the end of exactly how many questions in the worst case?",
+    "options": [
+      "1,000",
+      "999",
+      "500",
+      "10"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '10'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following is (are) true about virtual memory systems that use pages?\nI. The virtual address space can be larger than the amount of physical memory.\nII. Programs must be resident in main memory throughout their execution.\nIII. Pages correspond to semantic characteristics of the program.",
+    "options": [
+      "I only",
+      "II only",
+      "I and II",
+      "I and III"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'I only'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following is usually NOT represented in a subroutine's activation record frame for a stack-based programming language?",
+    "options": [
+      "Values of local variables",
+      "A heap area",
+      "The return address",
+      "Stack pointer for the calling activation record"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'A heap area'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following statements about a remote procedure call is true?",
+    "options": [
+      "It is used to call procedures with addresses that are farther than 2^16 bytes away.",
+      "It cannot return a value.",
+      "It cannot pass parameters by reference.",
+      "It cannot call procedures implemented in a different language."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'It cannot pass parameters by reference.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Of the following sorting algorithms, which has a running time that is LEAST dependent on the initial ordering of the input?",
+    "options": [
+      "Insertion sort",
+      "Quicksort",
+      "Merge sort",
+      "Selection sort"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Merge sort'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "A particular parallel program computation requires 100 seconds when executed on a single processor. If 40 percent of this computation is \"inherently sequential\" (i.e., will not benefit from additional processors), then the theoretically best possible elapsed times for this program running with 2 and 4 processors, respectively, are",
+    "options": [
+      "20 and 10 seconds",
+      "30 and 15 seconds",
+      "50 and 25 seconds",
+      "70 and 55 seconds"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '70 and 55 seconds'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Consider the representation of six-bit numbers by two's complement, one's complement, or by sign and magnitude. In which representation is there overflow from the addition of the integers 011000 and 011000?",
+    "options": [
+      "Two's complement only",
+      "Sign and magnitude and one's complement only",
+      "Two's complement and one's complement only",
+      "All three representations"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'All three representations'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Of the following, which best characterizes computers that use memory-mapped I/O?",
+    "options": [
+      "The computer provides special instructions for manipulating I/O ports.",
+      "I/O ports are placed at addresses on the bus and are accessed just like other memory locations.",
+      "To perform an I/O operation, it is sufficient to place the data in an address register and call the channel to perform the operation.",
+      "Ports are referenced only by memory-mapped instructions of the computer and are located at hardwired memory locations."
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'I/O ports are placed at addresses on the bus and are accessed just like other memory locations.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Many cryptographic protocols base their security on assumptions about the computational difficulty of integer factorization. Integer factorization serves this purpose because we believe that",
+    "options": [
+      "integer multiplication is a function whose inverse, factorization, remains difficult for a large class of inputs",
+      "P = NP",
+      "even if P = NP, integer factorization is still likely not to be polynomial-time computable",
+      "testing primality is computationally intractable"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'integer multiplication is a function whose inverse, factorization, remains difficult for a large class of inputs'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following sets of bit strings CANNOT be described with a regular expression?",
+    "options": [
+      "All bit strings whose number of zeros is a multiple of five",
+      "All bit strings starting with a zero and ending with a one",
+      "All bit strings with an even number of zeros",
+      "All bit strings with more ones than zeros"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'All bit strings with more ones than zeros'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following conditions can be expressed by a Boolean formula in the Boolean variables p_1, p_2, p_3, p_4 and the connectives ∧,∨ (without ¬)?\nI. At least three of p_1, p_2, p_3, p_4 are true.\nII. Exactly three of p_1, p_2, p_3, p_4 are true.\nIII. An even number of p_1, p_2, p_3, p_4 are true.",
+    "options": [
+      "I only",
+      "II only",
+      "III only",
+      "I and III"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'I only'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Two alternatives for interconnecting a set of processors with bidirectional links are (1) the fully interconnected network, in which each processor is directly connected to every other processor, and (2) the ring network, in which each processor is connected to two other processors. The worst-case path length for a network is the maximum, over all pairs of nodes in the network, of the minimum length paths (measured in number of links) between the nodes. For each type of interconnection of n processors, a figure of merit can be formed as the product of the number of links required for the network times the worst-case path length connecting any two processors. The ratio of this figure of merit for the fully interconnected network compared to that of the ring network, for even n > 2, is",
+    "options": [
+      "1/(n^2)",
+      "1/(n(n-1))",
+      "1/n",
+      "(n-1)/n"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '(n-1)/n'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "code_snippet",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "For a connected, undirected graph G = (V, E), which of the following must be true?\nI. Σ_{v∈V} degree(v) is even.\nII. |E| ≥ |V| − 1\nIII. G has at least one vertex with degree 1.",
+    "options": [
+      "I only",
+      "II only",
+      "III only",
+      "I and II"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'I and II'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "In multiprogrammed systems it is advantageous if some programs such as editors and compilers can be shared by several users. Which of the following must be true of multiprogrammed systems in order that a single copy of a program can be shared by several users?\nI. The program is a macro.\nII. The program is recursive.\nIII. The program is reentrant.",
+    "options": [
+      "I only",
+      "II only",
+      "III only",
+      "II and III only"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'III only'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Which of the following decimal numbers has an exact representation in binary notation?",
+    "options": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.5"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: '0.5'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Function signatures describe the types of the arguments to a function as well as the return value of the function. For instance, the addition function on reals has a signature of\nadd : real x real -> real\nsince it takes two real numbers and returns a real number. But, for a language that allows functions as return values, addition could be considered to have the signature\nadd : real -> (real -> real)\nwhich means that add takes a single real (the first operand) and returns a new function that itself takes a single real (the second operand) and returns a real (the result). This process of reducing a function with multiple arguments to a function with fewer arguments is called currying. Which of the following is correct?",
+    "options": [
+      "Currying can be applied to any function to the point where it has exactly one input argument.",
+      "Currying cannot be applied to functions of more than two arguments.",
+      "Currying cannot be applied to functions that return functions as arguments.",
+      "Currying cannot be applied w functions that haw arguments that are functions."
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Currying can be applied to any function to the point where it has exactly one input argument.'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "code_snippet",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "Array A contains 256 elements of 4 bytes each. Its first element is stored at physical address 4,096.\nArray B contains 512 elements of 4 bytes each. Its first element is stored at physical address 8,192.\nAssume that only arrays A and B can be cached in an initially empty, physically addressed, physically tagged, direct-mapped, 2K-byte cache with an 8-byte block size. The following loop is then executed.\nfor (i = 0; i < 256; i++)\n        A[i] = A[i] + B[2*i];\nDuring the execution of the loop, how many bytes will be written to memory if the cache has a write-back policy?",
+    "options": [
+      "0",
+      "256",
+      "1024",
+      "2000"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: '0'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "SoftwareEngineering",
+    "question_type": "theory",
+    "sub_topic": "Computer Science & Software Architecture",
+    "difficulty": "medium",
+    "question_text": "In which of the following representations of numbers by 8-bit words is the addition of the integers 109 and -42 within range?\nI. One's complement\nII. Two's complement\nIII. Sign and magnitude",
+    "options": [
+      "I only",
+      "II only",
+      "I and II only",
+      "I, II, and III"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'I, II, and III'. Sourced from verified MMLU (College Computer Science Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following styles of fuzzer is more likely to explore paths covering every line of code in the following program?",
+    "options": [
+      "Generational",
+      "Blackbox",
+      "Whitebox",
+      "Mutation-based"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Whitebox'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Assume that a TLS connection has been established successfully between a client and a server. Establishing the session included checking the server certificate and executing a DiffieHelmann exchange, but the client did not provide a client certificate. Further, assume that the client and server are honest, that the client and server don’t leak their keys, and that the cryptography is good. Which of the following attacks does TLS protect against?\n1. An attacker replaying bytes that a client sent earlier.\n2. An attacker impersonating the server.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'True, True'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "MIT’s Kerberos KDC server has a maximum ticket lifetime of 24 hours (for most user principals). What ensures that an expired Kerberos ticket can no longer be used?",
+    "options": [
+      "The Kerberos server (KDC) refuses to establish new connections between clients and servers for expired tickets.",
+      "When a client connects to a server, the server sets a 24-hour timer to terminate the connection, which ensures a client cannot remain connected past the ticket’s maximum lifetime.",
+      "When a client connects to a server, the server compares the ticket’s expiration time to the server’s current clock, and refuses to authenticate the user if the ticket expiration time is in the past.",
+      "When a client connects to a server, the server sends a query to the KDC to check if the ticket is still valid with respect to the KDC’s clock, and refuses to authenticate the user if the KDC reports that the ticket is expired."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'When a client connects to a server, the server compares the ticket’s expiration time to the server’s current clock, and refuses to authenticate the user if the ticket expiration time is in the past.'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "In Message Condentiality, the transmitted message must make sense to only intended",
+    "options": [
+      "Receiver",
+      "Sender",
+      "Modulor",
+      "Translator"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Receiver'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following is a remote Trojan?",
+    "options": [
+      "Troya",
+      "DaCryptic",
+      "BankerA",
+      "Game-Troj"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Troya'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "______________ is a widespread app’s coding mistake made by developers which could be exploited by an attacker for gaining access or malfunctioning your system.",
+    "options": [
+      "Memory leakage",
+      "Buffer-overrun",
+      "Less processing power",
+      "Inefficient programming"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Buffer-overrun'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Consider the paper Native Client: A Sandbox for Portable, Untrusted x86 Native Code by Yee et al. Ben Bitdiddle notes that NaCl uses Intel x86 segmentation to ensure that the sandboxed module does not read or write memory outside its own data area, and does not execute instructions outside its own code. Ben thinks that with these restrictions alone, executing the sandboxed module must be safe; that is, he thinks validation is not needed. Ben is wrong. Circle the types of x86 machine instructions that the validator always forbids in sandboxed code. Please ignore trampoline and springboard code.",
+    "options": [
+      "all instructions that modify segment state",
+      "all loads or stores to addresses that are not 0 mod 32",
+      "all indirect loads or stores (via an address in a register or variable)",
+      "all indirect jumps (via an address in a register or variable)"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'all instructions that modify segment state'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "____________ is also a part of darknet that is employed for transferring files anonymously.",
+    "options": [
+      "Freenet",
+      "ARPANET",
+      "Stuxnet",
+      "Internet"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Freenet'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Why apps developed in languages like C, C++ is prone to Buffer-overflow?",
+    "options": [
+      "No string boundary checks in predefined functions",
+      "No storage check in the external memory",
+      "No processing power check",
+      "No database check"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'No string boundary checks in predefined functions'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Man in the middle attack can endanger the security of Diffie Hellman method if two parties are not",
+    "options": [
+      "Joined",
+      "Authenticated",
+      "Submitted",
+      "Shared"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Authenticated'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "An integer overflow occurs when",
+    "options": [
+      "an integer expression's result \"wraps around\"; instead of creating a very large number, a very small (or negative) number ends up getting created",
+      "an integer is used as if it was a pointer",
+      "an integer is used to access a buffer outside of the buffer's bounds",
+      "there is no more space to hold integers in the program"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'there is no more space to hold integers in the program'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Let HH be a Merkle-Damgard hash function is H:X^{\\leq L} \\to TH:X^≤L  →T. Construct a MAC from this HH as follows: \\ \\ S(k,m) = H(k \\| m)  S(k,m)=H(k∥m). This mac is insecure because:",
+    "options": [
+      "Given H(k \\| m)H(k∥m) anyone can compute H(w \\| k \\| m \\| \\text{PB})H(w∥k∥m∥PB) for any ww",
+      "Given H(k \\| m)H(k∥m) anyone can compute H(k \\| m \\| w)H(k∥m∥w) for any ww",
+      "Given H(k \\| m)H(k∥m) anyone can compute H(k \\| m \\| \\text{PB} \\| w)H(k∥m∥PB∥w) for any ww",
+      "Anyone can compute H( k \\| m )H(k∥m) for any mm"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Given H(k \\| m)H(k∥m) anyone can compute H(k \\| m \\| \\text{PB} \\| w)H(k∥m∥PB∥w) for any ww'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Suppose that Alice and Bob sent confidential text messages to one another last month through an encrypted messaging system. Alice and Bob are worried that an adversary might compromise one of their computers today, while they are taking the 6.858 final exam, and would then be able to decrypt those messages. Which of the following security properties can address Alice and Bob’s concern?",
+    "options": [
+      "Authentication.",
+      "Deniability.",
+      "Forward secrecy",
+      "Backward secrecy."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Forward secrecy'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "The AH Protocol provides source authentication and data integrity, but not",
+    "options": [
+      "Integrity",
+      "Privacy",
+      "Nonrepudiation",
+      "Both A & C"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Privacy'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following is not a security exploit?",
+    "options": [
+      "Eavesdropping",
+      "Cross-site scripting",
+      "Authentication",
+      "SQL Injection"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Authentication'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "_______________ is the central node of 802.11 wireless operations.",
+    "options": [
+      "WPA",
+      "Access Point",
+      "WAP",
+      "Access Port"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Access Point'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "In MD-5 the length of the message digest is",
+    "options": [
+      "160",
+      "128",
+      "64",
+      "54"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '128'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "What is Nmap?",
+    "options": [
+      "It is a scanner which works by injecting packets to a range of addresses, and inferring what hosts and services might be at those addresses, based on the responses",
+      "It is a network fuzz testing tool",
+      "It is a map of the Internet",
+      "It is a suite of tools for scripting attacks: probe, construct, encode, inject, wait for response"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'It is a scanner which works by injecting packets to a range of addresses, and inferring what hosts and services might be at those addresses, based on the responses'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "How do you prevent SQL injection?",
+    "options": [
+      "Escape queries",
+      "Interrupt requests",
+      "Merge tables",
+      "All of the above"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Escape queries'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "What does it mean to \"be stealthy\" during a penetration test?",
+    "options": [
+      "Performing the tests from an undisclosed location",
+      "Using encryption during tests to make the source of attacks impossible to determine",
+      "Performing penetration testing without the target organization knowing",
+      "Taking care to avoid activities during a penetration test that might attract attention, e.g., by operators or IDS services"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'Taking care to avoid activities during a penetration test that might attract attention, e.g., by operators or IDS services'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following is not a transport layer vulnerability?",
+    "options": [
+      "Mishandling of undefined, poorly defined variables",
+      "The Vulnerability that allows “fingerprinting” & other enumeration of host information",
+      "Overloading of transport-layer mechanisms",
+      "Unauthorized network access"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'Unauthorized network access'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "In Brumley and Boneh’s paper on side-channel attacks, why does blinding prevent the timing attack from working?",
+    "options": [
+      "Blinding prevents the server from using the CRT optimization, which is essential to the timing attack.",
+      "Blinding changes the p and q primes that are used, so an adversary cannot learn the server’s true p and q values.",
+      "Blinding randomizes the ciphertext being decrypted, thus obscuring the correlation between an adversary’s input and the timing differences.",
+      "Blinding adds a random amount of time to the decryption due to the multiplication and division by the blinding random value r, which obscures the timing differences used in the attack."
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Blinding randomizes the ciphertext being decrypted, thus obscuring the correlation between an adversary’s input and the timing differences.'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "The openSSL implementation described in “Remote Timing Attacks are Practical” (by Brumley and Boneh) uses the following performance optimizations: Chinese Remainder (CR), Montgomery Representation (MR), Karatsuba Multiplication (KM), and Repeated squaring and Sliding windows (RS). Which of the following options would close the timing channel attack described in the paper if you turned the listed optimizations off?\n1. RS and KM\n2. RS and MR",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'False, True'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Public key encryption is advantageous over Symmetric key Cryptography because of",
+    "options": [
+      "Speed",
+      "Space",
+      "Key exchange",
+      "Key length"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Key exchange'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "The __________ was a huge marketplace of Dark Web specifically famous for selling of illegal drugs & narcotics as well as you can find a wide range of other goods for sale.",
+    "options": [
+      "Silk Road",
+      "Cotton Road",
+      "Dark Road",
+      "Drug Road"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Silk Road'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "The ______________ is categorized as an unknown segment of the Deep Web which has been purposely kept hidden & is inaccessible using standard web browsers.",
+    "options": [
+      "Haunted web",
+      "World Wide Web",
+      "Dark web",
+      "Surface web"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Dark web'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "What does EXE do when the STP solver times out on a constraint query for a particular path?",
+    "options": [
+      "Assume that the query is satisfiable and continue executing the path.",
+      "Assume that the query is not satisfiable and stop executing the path",
+      "Restart STP and retry the query, up to a limited number of retries.",
+      "Remove a subset of the constraints and retry the query."
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Assume that the query is not satisfiable and stop executing the path'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "To verify a digital signature we need the",
+    "options": [
+      "Sender’s Private key",
+      "Sender’s Public key",
+      "Receiver’s Private key",
+      "Receiver’s Public key"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Sender’s Public key'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Suppose you want to use fuzzing on a program to try to find memory errors; which of the following statements is true?",
+    "options": [
+      "You should not use a grammar-based fuzzer, because its adherence to the grammar means it will not find memory errors",
+      "Compiling the program with address sanitizer (ASAN) will make errors harder to reproduce",
+      "Compiling the program with address sanitizer (ASAN) will make the source of a memory error easier to find",
+      "Fuzzing doesn't find memory errors, it finds crashes and hangs"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Compiling the program with address sanitizer (ASAN) will make the source of a memory error easier to find'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Based on the paper “SoK: SSL and HTTPS: Revisiting past challenges and evaluating certificates trust model enhancements”, which of the following statements are false?",
+    "options": [
+      "Valid DV certificates provide more confidence to a user that she is connecting to the intended party than valid EV certificates.",
+      "OCSP stapling allows a server to prove to a browser that its certificate hasn’t been revoked.",
+      "DANE makes it difficult for an adversary to launch a SSL stripping attack.",
+      "Server key-pinning makes it harder for an adversary to convince a CA to mint a certificate for a site and launch an MITM attack on that site."
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'Valid DV certificates provide more confidence to a user that she is connecting to the intended party than valid EV certificates.'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "What tool can be used to perform SNMP enumeration?",
+    "options": [
+      "DNSlookup",
+      "Whois",
+      "Nslookup",
+      "IP Network Browser"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'IP Network Browser'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which among them has the strongest wireless security?",
+    "options": [
+      "WEP",
+      "WPA",
+      "WPA2",
+      "WPA3"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'WPA3'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Suppose Unix did not provide a way of passing file descriptors between processes, but still allowed inheriting file descriptors from a parent on fork and exec. What aspects of the OKWS design would break without file descriptor passing?\n1. It would be impossible for services to get a TCP connection to the client web browser.\n2. It would be impossible for okd to run as a non-root user.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'True, False'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Failed sessions allow brute-force attacks on access credentials. This type of attacks are done in which layer of the OSI model?",
+    "options": [
+      "Physical layer",
+      "Data-link Layer",
+      "Session layer",
+      "Presentation layer"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Session layer'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following is an authentication method?",
+    "options": [
+      "Secret question",
+      "Biometric",
+      "SMS code",
+      "All of the above"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'All of the above'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "When does a buffer overflow occur, generally speaking?",
+    "options": [
+      "when writing to a pointer that has been freed",
+      "when copying a buffer from the stack to the heap",
+      "when a pointer is used to access memory not allocated to it",
+      "when the program notices a buffer has filled up, and so starts to reject requests"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'when a pointer is used to access memory not allocated to it'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "A digital signature needs a",
+    "options": [
+      "Private-key system",
+      "Shared-key system",
+      "Public-key system",
+      "All of them"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Public-key system'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "A packet filter firewall filters at the",
+    "options": [
+      "Application or transport",
+      "Data link layer",
+      "Physical Layer",
+      "Network or transport layer"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'Network or transport layer'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Let I = (S,V)I=(S,V) be a MAC. Suppose S(k,m)S(k,m) is always 5 bits long. Can this MAC be secure?",
+    "options": [
+      "No, an attacker can simply guess the tag for messages",
+      "It depends on the details of the MAC",
+      "Yes, the attacker cannot generate a valid tag for any message",
+      "Yes, the PRG is pseudorandom"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'No, an attacker can simply guess the tag for messages'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following deals with network intrusion detection and real-time traffic analysis?",
+    "options": [
+      "John the Ripper",
+      "L0phtCrack",
+      "Snort",
+      "Nessus"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'Snort'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "The Message condentiality or privacy means that the sender and the receiver expect",
+    "options": [
+      "Integrity",
+      "Condentiality",
+      "Authentication",
+      "Nonrepudiation"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Condentiality'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "When a wireless user authenticates to any AP, both of them go in the course of four-step authentication progression which is called _____________",
+    "options": [
+      "AP-handshaking",
+      "4-way handshake",
+      "4-way connection",
+      "wireless handshaking"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: '4-way handshake'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Message authentication is a service beyond",
+    "options": [
+      "Message Condentiality",
+      "Message Integrity",
+      "Message Splashing",
+      "Message Sending"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'Message Integrity'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following are most vulnerable to injection attacks?",
+    "options": [
+      "Session IDs",
+      "Registry keys",
+      "Network communications",
+      "SQL queries based on user input"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'SQL queries based on user input'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Assume that a TLS connection has been established successfully between a client and a server. Establishing the session included checking the server certificate and executing a DiffieHelmann exchange, but the client did not provide a client certificate. Further, assume that the client and server are honest, that the client and server don’t leak their keys, and that the cryptography is good. Which of the following attacks does TLS protect against?\n1. An attacker replacing bytes sent by a client with bytes of the attacker’s own choosing.\n2. An attacker reading the plaintext bytes sent by a client.",
+    "options": [
+      "True, True",
+      "False, False",
+      "True, False",
+      "False, True"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'True, True'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following is a Wireless traffic Sniffing tool?",
+    "options": [
+      "Maltego",
+      "BurpSuit",
+      "Nessus",
+      "Wireshark"
+    ],
+    "correct_option_index": 3,
+    "explanation": "The correct answer is: 'Wireshark'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "A ___________ is a method in which a computer security mechanism is bypassed untraceable for accessing the computer or its information.",
+    "options": [
+      "front-door",
+      "backdoor",
+      "clickjacking",
+      "key-logging"
+    ],
+    "correct_option_index": 1,
+    "explanation": "The correct answer is: 'backdoor'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Which of the following is not a block cipher operating mode?",
+    "options": [
+      "ECB",
+      "CFB",
+      "CBF",
+      "CBC"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'CBF'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "What is a web proxy?",
+    "options": [
+      "A piece of software that intercepts and possibly modifies requests (and responses) between a web browser and web server",
+      "An agent that makes decisions on the client's behalf when interacting with web applications",
+      "A piece of software that makes a web application look like a standalone application, making it easier to test",
+      "A simulator for the web, for use when off-line"
+    ],
+    "correct_option_index": 0,
+    "explanation": "The correct answer is: 'A piece of software that intercepts and possibly modifies requests (and responses) between a web browser and web server'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "CyberSecurity",
+    "question_type": "theory",
+    "sub_topic": "Computer Security & Cryptography",
+    "difficulty": "medium",
+    "question_text": "Buffer-overflow may remain as a bug in apps if __________ are not done fully.",
+    "options": [
+      "boundary hacks",
+      "memory checks",
+      "boundary checks",
+      "buffer checks"
+    ],
+    "correct_option_index": 2,
+    "explanation": "The correct answer is: 'boundary checks'. Sourced from verified MMLU (Computer Security Benchmark).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef remove_Occ(s,ch): \n    for i in range(len(s)): \n        if (s[i] == ch): \n            s = s[0 : i] + s[i + 1:] \n            break\n    for i in range(len(s) - 1,-1,-1):  \n        if (s[i] == ch): \n            s = s[0 : i] + s[i + 1:] \n            break\n    return s\n\nprint(remove_Occ(\"hello\",\"l\"))\n```",
+    "options": [
+      "\"heo\"",
+      "'heo!'",
+      "'HEO'",
+      "'he'"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `remove_Occ(\"hello\",\"l\")` evaluates to `\"heo\"`. Sourced from Google Research MBPP (Task #11).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef sort_matrix(M):\n    result = sorted(M, key=sum)\n    return result\n\nprint(sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]]))\n```",
+    "options": [
+      "[[1, 1, 1], [1, 2, 3], [2, 4, 5]]",
+      "[[2, 4, 5], [1, 2, 3], [1, 1, 1]]",
+      "[[1, 1, 1], [1, 2, 3], [2, 4, 5], [1, 1, 1]]",
+      "[[1, 1, 1], [1, 2, 3]]"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `sort_matrix([[1, 2, 3], [2, 4, 5], [1, 1, 1]])` evaluates to `[[1, 1, 1], [1, 2, 3], [2, 4, 5]]`. Sourced from Google Research MBPP (Task #12).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef find_Volume(l,b,h) : \n    return ((l * b * h) / 2)\n\nprint(find_Volume(10,8,6))\n```",
+    "options": [
+      "239",
+      "480",
+      "0",
+      "240"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `find_Volume(10,8,6)` evaluates to `240`. Sourced from Google Research MBPP (Task #14).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\nimport re\ndef text_lowercase_underscore(text):\n        patterns = '^[a-z]+_[a-z]+$'\n        if re.search(patterns,  text):\n                return True\n        else:\n                return False\n\nprint(text_lowercase_underscore(\"aab_cbbbc\"))\n```",
+    "options": [
+      "(True)",
+      "TypeError: unsupported operand",
+      "None",
+      "False"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `text_lowercase_underscore(\"aab_cbbbc\")` evaluates to `(True)`. Sourced from Google Research MBPP (Task #16).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef square_perimeter(a):\n  perimeter=4*a\n  return perimeter\n\nprint(square_perimeter(10))\n```",
+    "options": [
+      "40",
+      "39",
+      "80",
+      "0"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `square_perimeter(10)` evaluates to `40`. Sourced from Google Research MBPP (Task #17).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\nNO_OF_CHARS = 256\ndef str_to_list(string): \n\ttemp = [] \n\tfor x in string: \n\t\ttemp.append(x) \n\treturn temp \ndef lst_to_string(List): \n\treturn ''.join(List) \ndef get_char_count_array(string): \n\tcount = [0] * NO_OF_CHARS \n\tfor i in string: \n\t\tcount[ord(i)] += 1\n\treturn count \ndef remove_dirty_chars(string, second_string): \n\tcount = get_char_count_array(second_string) \n\tip_ind = 0\n\tres_ind = 0\n\ttemp = '' \n\tstr_list = str_to_list(string) \n\twhile ip_ind != len(str_list): \n\t\ttemp = str_list[ip_ind] \n\t\tif count[ord(temp)] == 0: \n\t\t\tstr_list[res_ind] = str_list[ip_ind] \n\t\t\tres_ind += 1\n\t\tip_ind+=1\n\treturn lst_to_string(str_list[0:res_ind])\n\nprint(remove_dirty_chars(\"probasscurve\", \"pros\"))\n```",
+    "options": [
+      "'BACUVE'",
+      "'bacuv'",
+      "'bacuve'",
+      "'bacuve!'"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `remove_dirty_chars(\"probasscurve\", \"pros\")` evaluates to `'bacuve'`. Sourced from Google Research MBPP (Task #18).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef test_duplicate(arraynums):\n    nums_set = set(arraynums)    \n    return len(arraynums) != len(nums_set)\n\nprint(test_duplicate(([1,2,3,4,5])))\n```",
+    "options": [
+      "None",
+      "TypeError: unsupported operand",
+      "True",
+      "False"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `test_duplicate(([1,2,3,4,5]))` evaluates to `False`. Sourced from Google Research MBPP (Task #19).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef is_woodall(x): \n\tif (x % 2 == 0): \n\t\treturn False\n\tif (x == 1): \n\t\treturn True\n\tx = x + 1 \n\tp = 0\n\twhile (x % 2 == 0): \n\t\tx = x/2\n\t\tp = p + 1\n\t\tif (p == x): \n\t\t\treturn True\n\treturn False\n\nprint(is_woodall(383))\n```",
+    "options": [
+      "False",
+      "True",
+      "TypeError: unsupported operand",
+      "None"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `is_woodall(383)` evaluates to `True`. Sourced from Google Research MBPP (Task #20).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef rev(num):    \n    rev_num = 0\n    while (num > 0):  \n        rev_num = (rev_num * 10 + num % 10) \n        num = num // 10  \n    return rev_num  \ndef check(n):    \n    return (2 * rev(n) == n + 1)\n\nprint(check(70))\n```",
+    "options": [
+      "TypeError: unsupported operand",
+      "True",
+      "None",
+      "False"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `check(70)` evaluates to `False`. Sourced from Google Research MBPP (Task #56).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef find_Max_Num(arr) : \n    n = len(arr)\n    arr.sort(reverse = True) \n    num = arr[0] \n    for i in range(1,n) : \n        num = num * 10 + arr[i] \n    return num\n\nprint(find_Max_Num([1,2,3]))\n```",
+    "options": [
+      "320",
+      "0",
+      "642",
+      "321"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `find_Max_Num([1,2,3])` evaluates to `321`. Sourced from Google Research MBPP (Task #57).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef opposite_Signs(x,y): \n    return ((x ^ y) < 0);\n\nprint(opposite_Signs(1,-2))\n```",
+    "options": [
+      "TypeError: unsupported operand",
+      "False",
+      "True",
+      "None"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `opposite_Signs(1,-2)` evaluates to `True`. Sourced from Google Research MBPP (Task #58).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef is_octagonal(n): \n\treturn 3 * n * n - 2 * n\n\nprint(is_octagonal(5))\n```",
+    "options": [
+      "64",
+      "130",
+      "65",
+      "66"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `is_octagonal(5)` evaluates to `65`. Sourced from Google Research MBPP (Task #59).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\nfrom collections import defaultdict\ndef count_Substrings(s):\n    n = len(s)\n    count,sum = 0,0\n    mp = defaultdict(lambda : 0)\n    mp[0] += 1\n    for i in range(n):\n        sum += ord(s[i]) - ord('0')\n        count += mp[sum - (i + 1)]\n        mp[sum - (i + 1)] += 1\n    return count\n\nprint(count_Substrings('112112'))\n```",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "12"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `count_Substrings('112112')` evaluates to `6`. Sourced from Google Research MBPP (Task #61).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef smallest_num(xs):\n  return min(xs)\n\nprint(smallest_num([10, 20, 1, 45, 99]))\n```",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "None"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `smallest_num([10, 20, 1, 45, 99])` evaluates to `1`. Sourced from Google Research MBPP (Task #62).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef max_difference(test_list):\n  temp = [abs(b - a) for a, b in test_list]\n  res = max(temp)\n  return (res)\n\nprint(max_difference([(3, 5), (1, 7), (10, 3), (1, 2)]))\n```",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "14"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `max_difference([(3, 5), (1, 7), (10, 3), (1, 2)])` evaluates to `7`. Sourced from Google Research MBPP (Task #63).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef subject_marks(subjectmarks):\n#subject_marks = [('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)])\n subjectmarks.sort(key = lambda x: x[1])\n return subjectmarks\n\nprint(subject_marks([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)]))\n```",
+    "options": [
+      "[('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)]",
+      "[('Maths', 97), ('Science', 90), ('English', 88), ('Social sciences', 82)]",
+      "[('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]",
+      "[('Social sciences', 82), ('English', 88), ('Science', 90)]"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `subject_marks([('English', 88), ('Science', 90), ('Maths', 97), ('Social sciences', 82)])` evaluates to `[('Social sciences', 82), ('English', 88), ('Science', 90), ('Maths', 97)]`. Sourced from Google Research MBPP (Task #64).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef recursive_list_sum(data_list):\n\ttotal = 0\n\tfor element in data_list:\n\t\tif type(element) == type([]):\n\t\t\ttotal = total + recursive_list_sum(element)\n\t\telse:\n\t\t\ttotal = total + element\n\treturn total\n\nprint(recursive_list_sum(([1, 2, [3,4],[5,6]])))\n```",
+    "options": [
+      "21",
+      "22",
+      "20",
+      "42"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `recursive_list_sum(([1, 2, [3,4],[5,6]]))` evaluates to `21`. Sourced from Google Research MBPP (Task #65).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef pos_count(list):\n  pos_count= 0\n  for num in list: \n    if num >= 0: \n      pos_count += 1\n  return pos_count\n\nprint(pos_count([1,-2,3,-4]))\n```",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "2"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `pos_count([1,-2,3,-4])` evaluates to `2`. Sourced from Google Research MBPP (Task #66).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef bell_number(n):   \n    bell = [[0 for i in range(n+1)] for j in range(n+1)] \n    bell[0][0] = 1\n    for i in range(1, n+1): \n        bell[i][0] = bell[i-1][i-1]  \n        for j in range(1, i+1): \n            bell[i][j] = bell[i-1][j-1] + bell[i][j-1]   \n    return bell[n][0]\n\nprint(bell_number(2))\n```",
+    "options": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `bell_number(2)` evaluates to `2`. Sourced from Google Research MBPP (Task #67).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef is_Monotonic(A): \n    return (all(A[i] <= A[i + 1] for i in range(len(A) - 1)) or\n            all(A[i] >= A[i + 1] for i in range(len(A) - 1)))\n\nprint(is_Monotonic([6, 5, 4, 4]))\n```",
+    "options": [
+      "None",
+      "True",
+      "False",
+      "TypeError: unsupported operand"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `is_Monotonic([6, 5, 4, 4])` evaluates to `True`. Sourced from Google Research MBPP (Task #68).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef is_sublist(l, s):\n\tsub_set = False\n\tif s == []:\n\t\tsub_set = True\n\telif s == l:\n\t\tsub_set = True\n\telif len(s) > len(l):\n\t\tsub_set = False\n\telse:\n\t\tfor i in range(len(l)):\n\t\t\tif l[i] == s[0]:\n\t\t\t\tn = 1\n\t\t\t\twhile (n < len(s)) and (l[i+n] == s[n]):\n\t\t\t\t\tn += 1\t\t\t\t\n\t\t\t\tif n == len(s):\n\t\t\t\t\tsub_set = True\n\treturn sub_set\n\nprint(is_sublist([2,4,3,5,7],[3,7]))\n```",
+    "options": [
+      "None",
+      "True",
+      "TypeError: unsupported operand",
+      "False"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `is_sublist([2,4,3,5,7],[3,7])` evaluates to `False`. Sourced from Google Research MBPP (Task #69).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef find_equal_tuple(Input):\n  k = 0 if not Input else len(Input[0])\n  flag = 1\n  for tuple in Input:\n    if len(tuple) != k:\n      flag = 0\n      break\n  return flag\ndef get_equal(Input):\n  return find_equal_tuple(Input) == 1\n\nprint(get_equal([(11, 22, 33), (44, 55, 66)]))\n```",
+    "options": [
+      "TypeError: unsupported operand",
+      "False",
+      "None",
+      "True"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `get_equal([(11, 22, 33), (44, 55, 66)])` evaluates to `True`. Sourced from Google Research MBPP (Task #70).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef comb_sort(nums):\n    shrink_fact = 1.3\n    gaps = len(nums)\n    swapped = True\n    i = 0\n    while gaps > 1 or swapped:\n        gaps = int(float(gaps) / shrink_fact)\n        swapped = False\n        i = 0\n        while gaps + i < len(nums):\n            if nums[i] > nums[i+gaps]:\n                nums[i], nums[i+gaps] = nums[i+gaps], nums[i]\n                swapped = True\n            i += 1\n    return nums\n\nprint(comb_sort([5, 15, 37, 25, 79]))\n```",
+    "options": [
+      "[5, 15, 25, 37, 79, 5]",
+      "[5, 15, 25, 37, 79]",
+      "[79, 37, 25, 15, 5]",
+      "[5, 15, 25, 37]"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `comb_sort([5, 15, 37, 25, 79])` evaluates to `[5, 15, 25, 37, 79]`. Sourced from Google Research MBPP (Task #71).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef dif_Square(n): \n    if (n % 4 != 2): \n        return True\n    return False\n\nprint(dif_Square(5))\n```",
+    "options": [
+      "None",
+      "TypeError: unsupported operand",
+      "False",
+      "True"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `dif_Square(5)` evaluates to `True`. Sourced from Google Research MBPP (Task #72).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef is_samepatterns(colors, patterns):    \n    if len(colors) != len(patterns):\n        return False    \n    sdict = {}\n    pset = set()\n    sset = set()    \n    for i in range(len(patterns)):\n        pset.add(patterns[i])\n        sset.add(colors[i])\n        if patterns[i] not in sdict.keys():\n            sdict[patterns[i]] = []\n\n        keys = sdict[patterns[i]]\n        keys.append(colors[i])\n        sdict[patterns[i]] = keys\n\n    if len(pset) != len(sset):\n        return False   \n\n    for values in sdict.values():\n\n        for i in range(len(values) - 1):\n            if values[i] != values[i+1]:\n                return False\n\n    return True\n\nprint(is_samepatterns([\"red\",\"green\",\"green\"], [\"a\", \"b\", \"b\"]))\n```",
+    "options": [
+      "False",
+      "TypeError: unsupported operand",
+      "None",
+      "True"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `is_samepatterns([\"red\",\"green\",\"green\"], [\"a\", \"b\", \"b\"])` evaluates to `True`. Sourced from Google Research MBPP (Task #74).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef find_tuples(test_list, K):\n  res = [sub for sub in test_list if all(ele % K == 0 for ele in sub)]\n  return res\n\nprint(find_tuples([(6, 24, 12), (7, 9, 6), (12, 18, 21)], 6))\n```",
+    "options": [
+      "[(6, 24, 12)]",
+      "[None]",
+      "[]",
+      "[(6, 24, 12), 0]"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `find_tuples([(6, 24, 12), (7, 9, 6), (12, 18, 21)], 6)` evaluates to `[(6, 24, 12)]`. Sourced from Google Research MBPP (Task #75).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef is_Diff(n): \n    return (n % 11 == 0)\n\nprint(is_Diff (12345))\n```",
+    "options": [
+      "TypeError: unsupported operand",
+      "False",
+      "None",
+      "True"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `is_Diff (12345)` evaluates to `False`. Sourced from Google Research MBPP (Task #77).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef word_len(s): \n    s = s.split(' ')   \n    for word in s:    \n        if len(word)%2!=0: \n            return True  \n        else:\n          return False\n\nprint(word_len(\"Hadoop\"))\n```",
+    "options": [
+      "False",
+      "True",
+      "TypeError: unsupported operand",
+      "None"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `word_len(\"Hadoop\")` evaluates to `False`. Sourced from Google Research MBPP (Task #79).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef tetrahedral_number(n): \n\treturn (n * (n + 1) * (n + 2)) / 6\n\nprint(tetrahedral_number(5))\n```",
+    "options": [
+      "35",
+      "36",
+      "34",
+      "70"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `tetrahedral_number(5)` evaluates to `35`. Sourced from Google Research MBPP (Task #80).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef get_Char(strr):  \n    summ = 0\n    for i in range(len(strr)): \n        summ += (ord(strr[i]) - ord('a') + 1)  \n    if (summ % 26 == 0): \n        return ord('z') \n    else: \n        summ = summ % 26\n        return chr(ord('a') + summ - 1)\n\nprint(get_Char(\"abc\"))\n```",
+    "options": [
+      "'fx'",
+      "\"f\"",
+      "''",
+      "'None'"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `get_Char(\"abc\")` evaluates to `\"f\"`. Sourced from Google Research MBPP (Task #83).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef sequence(n): \n\tif n == 1 or n == 2: \n\t\treturn 1\n\telse: \n\t\treturn sequence(sequence(n-1)) + sequence(n-sequence(n-1))\n\nprint(sequence(10))\n```",
+    "options": [
+      "12",
+      "5",
+      "6",
+      "7"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `sequence(10)` evaluates to `6`. Sourced from Google Research MBPP (Task #84).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef centered_hexagonal_number(n):\n  return 3 * n * (n - 1) + 1\n\nprint(centered_hexagonal_number(10))\n```",
+    "options": [
+      "0",
+      "542",
+      "270",
+      "271"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `centered_hexagonal_number(10)` evaluates to `271`. Sourced from Google Research MBPP (Task #86).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\nimport collections as ct\ndef merge_dictionaries_three(dict1,dict2, dict3):\n    merged_dict = dict(ct.ChainMap({},dict1,dict2,dict3))\n    return merged_dict\n\nprint(merge_dictionaries_three({ \"R\": \"Red\", \"B\": \"Black\", \"P\": \"Pink\" }, { \"G\": \"Green\", \"W\": \"White\" },{ \"O\": \"Orange\", \"W\": \"White\", \"B\": \"Black\" }))\n```",
+    "options": [
+      "{'result': True}",
+      "{'B': 'Black', 'R': 'Red', 'P': 'Pink', 'G': 'Green', 'W': 'White', 'O': 'Orange'}",
+      "{}",
+      "None"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `merge_dictionaries_three({ \"R\": \"Red\", \"B\": \"Black\", \"P\": \"Pink\" }, { \"G\": \"Green\", \"W\": \"White\" },{ \"O\": \"Orange\", \"W\": \"White\", \"B\": \"Black\" })` evaluates to `{'B': 'Black', 'R': 'Red', 'P': 'Pink', 'G': 'Green', 'W': 'White', 'O': 'Orange'}`. Sourced from Google Research MBPP (Task #87).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\nimport collections\ndef freq_count(list1):\n  freq_count= collections.Counter(list1)\n  return freq_count\n\nprint(freq_count([10,10,10,10,20,20,20,20,40,40,50,50,30]))\n```",
+    "options": [
+      "{}",
+      "None",
+      "({10: 4, 20: 4, 40: 2, 50: 2, 30: 1})",
+      "{'result': True}"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `freq_count([10,10,10,10,20,20,20,20,40,40,50,50,30])` evaluates to `({10: 4, 20: 4, 40: 2, 50: 2, 30: 1})`. Sourced from Google Research MBPP (Task #88).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef closest_num(N):\n  return (N - 1)\n\nprint(closest_num(11))\n```",
+    "options": [
+      "20",
+      "9",
+      "11",
+      "10"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `closest_num(11)` evaluates to `10`. Sourced from Google Research MBPP (Task #89).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef len_log(list1):\n    max=len(list1[0])\n    for i in list1:\n        if len(i)>max:\n            max=len(i)\n    return max\n\nprint(len_log([\"python\",\"PHP\",\"bigdata\"]))\n```",
+    "options": [
+      "14",
+      "7",
+      "6",
+      "8"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `len_log([\"python\",\"PHP\",\"bigdata\"])` evaluates to `7`. Sourced from Google Research MBPP (Task #90).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef find_substring(str1, sub_str):\n   if any(sub_str in s for s in str1):\n       return True\n   return False\n\nprint(find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"],\"ack\"))\n```",
+    "options": [
+      "None",
+      "TypeError: unsupported operand",
+      "False",
+      "True"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `find_substring([\"red\", \"black\", \"white\", \"green\", \"orange\"],\"ack\")` evaluates to `True`. Sourced from Google Research MBPP (Task #91).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef is_undulating(n): \n\tn = str(n)\n\tif (len(n) <= 2): \n\t\treturn False\n\tfor i in range(2, len(n)): \n\t\tif (n[i - 2] != n[i]): \n\t\t\treturn False\n\treturn True\n\nprint(is_undulating(1212121))\n```",
+    "options": [
+      "True",
+      "None",
+      "False",
+      "TypeError: unsupported operand"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `is_undulating(1212121)` evaluates to `True`. Sourced from Google Research MBPP (Task #92).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef power(a,b):\n\tif b==0:\n\t\treturn 1\n\telif a==0:\n\t\treturn 0\n\telif b==1:\n\t\treturn a\n\telse:\n\t\treturn a*power(a,b-1)\n\nprint(power(3,4))\n```",
+    "options": [
+      "81",
+      "80",
+      "82",
+      "0"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `power(3,4)` evaluates to `81`. Sourced from Google Research MBPP (Task #93).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\nfrom operator import itemgetter \ndef index_minimum(test_list):\n  res = min(test_list, key = itemgetter(1))[0]\n  return (res)\n\nprint(index_minimum([('Rash', 143), ('Manjeet', 200), ('Varsha', 100)]))\n```",
+    "options": [
+      "'Varsh'",
+      "'VARSHA'",
+      "'Varsha'",
+      "'ahsraV'"
+    ],
+    "correct_option_index": 2,
+    "explanation": "Executing the function with `index_minimum([('Rash', 143), ('Manjeet', 200), ('Varsha', 100)])` evaluates to `'Varsha'`. Sourced from Google Research MBPP (Task #94).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef Find_Min_Length(lst):  \n    minLength = min(len(x) for x in lst )\n    return minLength\n\nprint(Find_Min_Length([[1],[1,2]]))\n```",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "None"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `Find_Min_Length([[1],[1,2]])` evaluates to `1`. Sourced from Google Research MBPP (Task #95).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef divisor(n):\n  for i in range(n):\n    x = len([i for i in range(1,n+1) if not n % i])\n  return x\n\nprint(divisor(15))\n```",
+    "options": [
+      "4",
+      "3",
+      "8",
+      "5"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `divisor(15)` evaluates to `4`. Sourced from Google Research MBPP (Task #96).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef frequency_lists(list1):\n    list1 = [item for sublist in list1 for item in sublist]\n    dic_data = {}\n    for num in list1:\n        if num in dic_data.keys():\n            dic_data[num] += 1\n        else:\n            key = num\n            value = 1\n            dic_data[key] = value\n    return dic_data\n\nprint(frequency_lists([[1, 2, 3, 2], [4, 5, 6, 2], [7, 8, 9, 5]]))\n```",
+    "options": [
+      "{1: 1, 2: 3, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1}",
+      "{}",
+      "{'result': True}",
+      "None"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `frequency_lists([[1, 2, 3, 2], [4, 5, 6, 2], [7, 8, 9, 5]])` evaluates to `{1: 1, 2: 3, 3: 1, 4: 1, 5: 2, 6: 1, 7: 1, 8: 1, 9: 1}`. Sourced from Google Research MBPP (Task #97).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef decimal_to_binary(n): \n    return bin(n).replace(\"0b\",\"\")\n\nprint(decimal_to_binary(8))\n```",
+    "options": [
+      "'0001'",
+      "'1000'",
+      "'100'",
+      "'1000!'"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `decimal_to_binary(8)` evaluates to `'1000'`. Sourced from Google Research MBPP (Task #99).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\nimport sys\ndef next_smallest_palindrome(num):\n    numstr = str(num)\n    for i in range(num+1,sys.maxsize):\n        if str(i) == str(i)[::-1]:\n            return i\n\nprint(next_smallest_palindrome(99))\n```",
+    "options": [
+      "101",
+      "202",
+      "102",
+      "100"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `next_smallest_palindrome(99)` evaluates to `101`. Sourced from Google Research MBPP (Task #100).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef kth_element(arr, k):\n  n = len(arr)\n  for i in range(n):\n    for j in range(0, n-i-1):\n      if arr[j] > arr[j+1]:\n        arr[j], arr[j+1] == arr[j+1], arr[j]\n  return arr[k-1]\n\nprint(kth_element([12,3,5,7,19], 2))\n```",
+    "options": [
+      "3",
+      "0",
+      "2",
+      "6"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `kth_element([12,3,5,7,19], 2)` evaluates to `3`. Sourced from Google Research MBPP (Task #101).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef snake_to_camel(word):\n        import re\n        return ''.join(x.capitalize() or '_' for x in word.split('_'))\n\nprint(snake_to_camel('python_program'))\n```",
+    "options": [
+      "'PythonProgram'",
+      "'margorPnohtyP'",
+      "'PythonProgram!'",
+      "'PythonProgra'"
+    ],
+    "correct_option_index": 0,
+    "explanation": "Executing the function with `snake_to_camel('python_program')` evaluates to `'PythonProgram'`. Sourced from Google Research MBPP (Task #102).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef eulerian_num(n, m): \n\tif (m >= n or n == 0): \n\t\treturn 0 \n\tif (m == 0): \n\t\treturn 1 \n\treturn ((n - m) * eulerian_num(n - 1, m - 1) +(m + 1) * eulerian_num(n - 1, m))\n\nprint(eulerian_num(3, 1))\n```",
+    "options": [
+      "8",
+      "4",
+      "5",
+      "3"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `eulerian_num(3, 1)` evaluates to `4`. Sourced from Google Research MBPP (Task #103).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef sort_sublists(input_list):\n    result = [sorted(x, key = lambda x:x[0]) for x in input_list] \n    return result\n\nprint(sort_sublists(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"])))\n```",
+    "options": [
+      "[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white'], ['green', 'orange']]",
+      "[['green', 'orange'], ['black', 'white']]",
+      "[['black', 'orange', 'white'], ['black', 'white'], ['green', 'orange']]",
+      "[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]"
+    ],
+    "correct_option_index": 3,
+    "explanation": "Executing the function with `sort_sublists(([\"green\", \"orange\"], [\"black\", \"white\"], [\"white\", \"black\", \"orange\"]))` evaluates to `[['green', 'orange'], ['black', 'white'], ['black', 'orange', 'white']]`. Sourced from Google Research MBPP (Task #104).",
+    "source": "Curated"
+  },
+  {
+    "domain": "Aptitude",
+    "question_type": "code_snippet",
+    "sub_topic": "Python Code Execution & Logic",
+    "difficulty": "medium",
+    "question_text": "What does the following Python snippet print?\n\n```python\ndef count(lst):   \n    return sum(lst)\n\nprint(count([True,False,True]))\n```",
+    "options": [
+      "3",
+      "2",
+      "0",
+      "1"
+    ],
+    "correct_option_index": 1,
+    "explanation": "Executing the function with `count([True,False,True])` evaluates to `2`. Sourced from Google Research MBPP (Task #105).",
+    "source": "Curated"
+  }
+]
